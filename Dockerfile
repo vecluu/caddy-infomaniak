@@ -3,7 +3,7 @@
 # Bumped automatically by .github/workflows/release.yml.
 ARG CADDY_VERSION=2.11.9
 # Bumped by pull request from .github/workflows/plugin-update.yml.
-ARG INFOMANIAK_VERSION=1.0.2
+ARG INFOMANIAK_VERSION=1.1.0
 
 # Runs on the build host and cross-compiles, so arm64 needs no emulation.
 FROM --platform=$BUILDPLATFORM caddy:${CADDY_VERSION}-builder AS build
